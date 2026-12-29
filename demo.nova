@@ -1,0 +1,3 @@
+say "Hello, World!"
+let age = 25
+say age + 5
